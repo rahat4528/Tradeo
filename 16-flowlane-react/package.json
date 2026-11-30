@@ -1,0 +1,7 @@
+{
+  "name": "16-flowlane-react",
+  "version": "1.0.0",
+  "description": "Interactive Column-Based Workflow Board (Blueprint #84)",
+  "scripts": { "test": "node --test tests/flowlane.test.js" },
+  "license": "MIT"
+}

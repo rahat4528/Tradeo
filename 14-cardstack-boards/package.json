@@ -1,0 +1,7 @@
+{
+  "name": "14-cardstack-boards",
+  "version": "1.0.0",
+  "description": "Drag-and-Drop Visual Task Management Workspace (Blueprint #81)",
+  "scripts": { "test": "node --test tests/cardstack.test.js" },
+  "license": "MIT"
+}

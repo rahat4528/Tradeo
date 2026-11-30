@@ -1,0 +1,7 @@
+{
+  "name": "15-sprinttrack-issues",
+  "version": "1.0.0",
+  "description": "Agile Bug Tracking & Issue Workflow System (Blueprint #83)",
+  "scripts": { "test": "node --test tests/sprinttrack.test.js" },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "17-campaignsms-plivo",
+  "version": "1.0.0",
+  "description": "Automated Bulk SMS Outreach Engine (Blueprint #91)",
+  "scripts": { "test": "node --test tests/campaignsms.test.js" },
+  "license": "MIT"
+}
